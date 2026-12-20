@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
+-keep class com.clipradar.app.data.** { *; }
+-keep class kotlinx.serialization.** { *; }
+-dontwarn org.slf4j.**
